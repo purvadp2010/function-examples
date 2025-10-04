@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //regular function or function declaration it is hoisted
+        function add(a, b) {
+            return a + b;
+        }
+        console.log(add(20, 5));// 
+
+
+        //call and add
+        console.log(add(3, 4)); // Output: 7
+
+        // Regular function declaration (hoisted)
+        function add(a, b) {
+            return a + b;
+        }
+
+        function greet(name) {
+            console.log("Hello " + name);
+        }
+        greet("Alice");
+
+        //hoisting
+        console.log(substract(10, 5));//5
+        function substract(a, b) {
+            return a - b;
+        }
+        // Arrow function
+        const addarrow = (a, b) => a + b;
+        console.log(addarrow(5, 3)); // 
+
+        number = (a, b) => {
+            c = 5;
+            return (a + b) * c;
+        };
+        console.log(number(2, 3));
+
+        // Named function expression
+        const multiply = function multiplyNumbers(a, b) {
+            return a * b;
+        };
+        console.log(multiply(3, 4)); // 12
+
+
+    </script>
+</body>
+
+</html>

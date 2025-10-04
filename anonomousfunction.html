@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Anonymous Function Expression Example</title>
+</head>
+
+<body>
+    <h2>Check the Console for Output</h2>
+
+    <script>
+        // Anonymous function expression assigned to variable 'greet'
+        const greet = function () {
+            return "Hello there!";
+        };
+        // Anonymous function to calculate square
+        const square = function (number) {
+            return number * number;
+        };
+
+        // Call the function and log the result
+        console.log(square(6)); // Output: 36 
+
+        (function () {
+            var privateVariable = "I'm private!";
+            console.log(privateVariable);
+        })();
+
+    </script>
+</body>
+
+</html>
